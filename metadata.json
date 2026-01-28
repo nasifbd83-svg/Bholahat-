@@ -1,0 +1,7 @@
+{
+  "name": "Bmss 24 ",
+  "description": "A volunteer application for social service and blood donation in Bholahat, Chapainawabganj.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
